@@ -1,11 +1,10 @@
 # In Class Programming (ICP-5):
 
-### Video Link:
+### Video Link:  
 
-### Github Link:
+### Github Link: https://github.com/tipparaju2010
 
 ### To-do application:
-
 Develop a basic to-do list application using Angular (not AngularJS)elements which are discussed and used in Use Case.
 
 ### Countdown Timer:
