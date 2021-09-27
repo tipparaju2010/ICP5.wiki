@@ -22,3 +22,7 @@ The app.component.html file contains the html for Todo and app.component.css con
 
 The app.timer.component.html file contains the html for timer and app.timer.component.css contains the CSS for Timerapplication. app.timer.component.ts is the typescript file that describes the behavior of the application. It contains functions for the operations performed in the To-do application such as updateTime.
 
+## Below are the code snippets and output:
+
+
+
