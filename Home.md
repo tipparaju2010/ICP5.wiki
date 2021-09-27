@@ -2,7 +2,7 @@
 
 ### Video Link:  
 
-### Github Link: https://github.com/tipparaju2010
+### Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP5-tipparaju2010
 
 ### To-do application:
 Develop a basic to-do list application using Angular (not AngularJS)elements which are discussed and used in Use Case.
